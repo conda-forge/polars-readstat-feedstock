@@ -10,7 +10,7 @@ source:
   sha256: 8ca4647906cc117e19e3f940b25992b280fc0511c9e52a18d08aeac40296b1ba
 
 build:
-  number: 0
+  number: 1
   script:
     - python -m pip install . -vv --no-deps --no-build-isolation
     - cargo-bundle-licenses --format yaml --output ./THIRDPARTY.yml
